@@ -1,5 +1,4 @@
-**SETTINGS.JSON INFO!**
-⠀
+
 Name: The name function is the name AutoLeak will use when it tweets out something. For example, if it Tweets out leaks, the footer will be [Your Name]
 
 Language: This is pretty easy to understand, it is the language used by the bot when generating cosmetics.
